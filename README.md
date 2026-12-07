@@ -16,7 +16,7 @@
 
 ## Контакты
 
-dima.foxtrot.soft@gmail.com
+foxtrotsoft@mail.ru
 
 © Foxtrot Soft. 2025
 
